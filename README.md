@@ -1,4 +1,4 @@
-# RAG System Interview Project
+# Funda AI Interview Project
 
 ## Overview
 
